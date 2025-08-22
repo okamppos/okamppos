@@ -1,16 +1,28 @@
-## Hi there 👋
+## Salve, I'm OKAMPPOS! 🖐️
+I'm starting out in this programming universe,
 
-<!--
-**okamppos/okamppos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I discovered this DIO bootcamp that made me really interested in this journey,
 
-Here are some ideas to get you started:
+it's not being easy, but with persistence, strength, focus and determination I will finish this course.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+### 📚 | road for hit |
+
+![Windows](https://img.shields.io/badge/Windows-F7DF1E?style=for-the-badge/logo=windows&logoColor)
+
+![Python](https://img.shields.io/badge/python-F&#C?style=for-the-badge&logo=python&logoColor=FF0000)
+
+ 
+ 
+ 
+ 
+ 
+ 
+#### 📩 | talk with noix |
+
+[![GitHub](https://img.shields.io/badge/GitHub-25D366?style=for-the-badge&logo=github&logoColor=black)](https://github.com/okamppos)
+
+[![Instagram](https://img.shields.io/badge/-Instagram-7289DA?style=for-the-badge&logo=instagram&logoColor=orange)](https://www.instagram.com/okamppos/)
