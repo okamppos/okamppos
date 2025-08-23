@@ -23,6 +23,6 @@ it's not being easy, but with persistence, strength, focus and determination I w
  
 #### 📩 | talk with noix |
 
-[![GitHub](https://img.shields.io/badge/GitHub-25D366?style=for-the-badge&logo=github&logoColor=black)](https://github.com/"seu user")
+[![GitHub](https://img.shields.io/badge/GitHub-25D366?style=for-the-badge&logo=github&logoColor=black)](https://github.com/("seu user"))
 
-[![Instagram](https://img.shields.io/badge/-Instagram-7289DA?style=for-the-badge&logo=instagram&logoColor=orange)](https://www.instagram.com/"seu user")
+[![Instagram](https://img.shields.io/badge/-Instagram-7289DA?style=for-the-badge&logo=instagram&logoColor=orange)](https://www.instagram.com/("seu user"))
